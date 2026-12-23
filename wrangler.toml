@@ -2,7 +2,7 @@ name = "aura-muse-group-manager"
 main = "src/worker.js"
 compatibility_date = "2026-12-23"
 
-[[d1_databases]]
+[[72d81db9-f60e-499b-9ae2-edcbeaeacd9f]]
 binding = "DB"
 database_name = "aura-muse-group-manager"
 database_id = "YOUR_D1_DATABASE_ID"
